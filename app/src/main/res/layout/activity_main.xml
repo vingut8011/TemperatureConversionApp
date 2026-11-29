@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#EAF2F8"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Vincent Gutierrez"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#153D69"
+            android:gravity="center"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Temperature Conversion"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="#153D69"
+            android:gravity="center"
+            android:layout_marginBottom="20dp"/>
+
+        <ImageView
+            android:id="@+id/thermometerImage"
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:src="@drawable/thermometer"
+            android:contentDescription="Temperature image"
+            android:layout_marginBottom="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Enter Temperature"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#153D69"
+            android:gravity="center"/>
+
+        <EditText
+            android:id="@+id/temperatureInput"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:hint="Enter a temperature"
+            android:inputType="numberDecimal|numberSigned"
+            android:textColor="#000000"
+            android:textColorHint="#666666"
+            android:gravity="center"
+            android:textSize="20sp"
+            android:layout_marginBottom="15dp"/>
+
+        <Button
+            android:id="@+id/btnFahrenheit"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Convert °F to °C"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1565C0"/>
+
+        <Button
+            android:id="@+id/btnCelsius"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="Convert °C to °F"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1565C0"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Conversion Result"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#153D69"
+            android:gravity="center"
+            android:layout_marginTop="25dp"/>
+
+        <TextView
+            android:id="@+id/resultText"
+            android:layout_width="match_parent"
+            android:layout_height="80dp"
+            android:text="Your result will appear here"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#153D69"
+            android:background="#FFFFFF"
+            android:gravity="center"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Fahrenheit: -100 to 250 °F\nCelsius: -75 to 125 °C"
+            android:textSize="16sp"
+            android:textColor="#455A64"
+            android:gravity="center"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Developed by Vincent Gutierrez"
+            android:textSize="14sp"
+            android:textColor="#455A64"
+            android:gravity="center"
+            android:layout_marginTop="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

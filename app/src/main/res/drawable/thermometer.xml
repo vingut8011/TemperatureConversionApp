@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="140dp"
+    android:height="140dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Light blue background -->
+    <path
+        android:fillColor="#D5E6F7"
+        android:pathData="M50,2 A48,48 0,1 1,50 98 A48,48 0,1 1,50 2 Z"/>
+
+    <!-- Thermometer outline -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#153D69"
+        android:strokeWidth="3"
+        android:pathData="M40,65 L40,16 A10,10 0,0 1,60 16 L60,65 A18,18 0,1 1,40 65 Z"/>
+
+    <!-- Red temperature level -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M46,35 L54,35 L54,72 L46,72 Z"/>
+
+    <!-- Red thermometer bulb -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M50,65 A12,12 0,1 1,50 89 A12,12 0,1 1,50 65 Z"/>
+
+    <!-- Temperature measurement lines -->
+    <path
+        android:strokeColor="#153D69"
+        android:strokeWidth="2"
+        android:pathData="M62,20 L73,20 M62,30 L69,30 M62,40 L73,40 M62,50 L69,50 M62,60 L73,60"/>
+
+</vector>
